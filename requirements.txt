@@ -1,0 +1,12 @@
+groq
+speechrecognition
+pyttsx3
+pyaudio
+python-dotenv
+rich
+pywhatkit
+edge-tts
+pygame
+pygetwindow
+pyautogui
+pillow
