@@ -1,16 +1,18 @@
-# J.A.R.V.I.S (Just A Rather Very Intelligent System) - V5 Premium
+# 🤖 ARVIS-AI: Personal Intelligent Assistant
+### *Advanced Real-time Virtual Intelligent System*
+
 [![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 [![AI Model](https://img.shields.io/badge/AI-Groq--Llama%203.3-orange.svg)](https://groq.com/)
 [![Status](https://img.shields.io/badge/Status-Active-green.svg)]()
 
-Asisten AI futuristik yang dirancang untuk menjadi pendamping setia dalam produktivitas dan hiburan. J.A.R.V.I.S V5 menggabungkan **Ocular Intelligence**, **Long-term Memory**, dan **WhatsApp Remote Orchestration** dalam satu ekosistem yang ringan namun мощный (powerful).
+**ARVIS** adalah proyek eksperimental untuk membangun asisten virtual berbasis AI yang terinspirasi dari konsep Jarvis. Proyek ini menggabungkan kekuatan LLM (Large Language Models) dengan kontrol sistem lokal untuk membantu produktivitas, manajemen tugas, dan automasi cerdas.
 
 ---
 
 ## 💎 Fitur Utama (V5 Edition)
 
 ### 🎙️ Core Intelligence & Voice
-- **Always Listening Protocol**: Jarvis siap siaga mendengarkan perintah tanpa perlu menekan tombol.
+- **Always Listening Protocol**: ARVIS siap siaga mendengarkan perintah tanpa perlu menekan tombol.
 - **Natural Voice**: Menggunakan Edge-TTS (Ardi/Gadis Neural) dengan intonasi yang sangat mirip manusia.
 - **Romantic Mode**: Mode khusus dengan suara wanita (Gadis Neural) dan gaya bicara yang lebih personal.
 
@@ -21,8 +23,8 @@ Asisten AI futuristik yang dirancang untuk menjadi pendamping setia dalam produk
 - **Custom Reminders**: Setel pengingat apa pun melalui perintah suara natural.
 
 ### 👁️ Ocular Vision & Self-Repair
-- **Ocular Intelligence**: Jarvis dapat "melihat" layar Anda untuk menganalisis kode, gambar, atau error menggunakan Llama 3.2 Vision.
-- **Protocol Sigma**: Jika sistem error, Jarvis akan mendiagnosis diri sendiri dan mengirimkan laporan detail ke asisten pengembang.
+- **Ocular Intelligence**: ARVIS dapat "melihat" layar Anda untuk menganalisis kode, gambar, atau error menggunakan Llama 3.2 Vision.
+- **Protocol Sigma**: Jika sistem error, ARVIS akan mendiagnosis diri sendiri dan mengirimkan laporan detail ke asisten pengembang.
 
 ### 📱 WhatsApp Orchestration (Remote Control)
 - **WhatsApp Twin (Neonize)**: Berfungsi sebagai sekretaris pribadi yang membalas chat orang lain secara otomatis saat Anda sibuk (dengan delay 2s agar aman dari ban).
@@ -31,7 +33,7 @@ Asisten AI futuristik yang dirancang untuk menjadi pendamping setia dalam produk
 
 ### 🖥️ Futuristic GUI & HUD
 - **Realistic Eye Tracking**: Widget dengan mata yang berkedip dan melihat sekeliling.
-- **Frequency Visualizer**: Animasi spektrum suara saat Jarvis berbicara atau berpikir.
+- **Frequency Visualizer**: Animasi spektrum suara saat ARVIS berbicara atau berpikir.
 - **Hologram Dashboard**: Tampilan full-screen ala Iron Man (HUD) untuk memonitor CPU, RAM, Network, dan Baterai.
 
 ---
@@ -55,8 +57,8 @@ Gunakan simbol `$` pada chat WhatsApp untuk mengontrol laptop dari jarak jauh:
 - **`$help`**: Menampilkan menu bantuan remote.
 - **`$screenshot`**: Mengambil screenshot dan mengirimkannya balik ke WA Anda.
 - **`$kirim file [kata kunci]`**: Mencari file di laptop dan mengirimkannya via WA.
-- **`$bangun`**: Membangunkan Jarvis yang sedang dalam mode tidur (Sleep Mode).
-- **`$vision`**: Memerintahkan Jarvis menganalisis layar saat ini & mengirim hasilnya.
+- **`$bangun`**: Membangunkan ARVIS yang sedang dalam mode tidur (Sleep Mode).
+- **`$vision`**: Memerintahkan ARVIS menganalisis layar saat ini & mengirim hasilnya.
 - **`$status laptop`**: Mengecek sisa baterai & status pengisian daya.
 - **`$cuaca`**: Mendapatkan laporan cuaca real-time & saran aktivitas.
 
@@ -77,7 +79,7 @@ Gunakan simbol `$` pada chat WhatsApp untuk mengontrol laptop dari jarak jauh:
    python main.py
    ```
 4. **Startup Otomatis**:
-   Katakan *"Jarvis, startup"* atau *"Otomatis jalan"* untuk menanamkan Jarvis ke Windows Registry (berjalan otomatis saat laptop nyala).
+   Katakan *"ARVIS, startup"* atau *"Otomatis jalan"* untuk menanamkan ARVIS ke Windows Registry (berjalan otomatis saat laptop nyala).
 
 ---
 
